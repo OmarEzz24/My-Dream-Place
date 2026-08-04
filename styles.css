@@ -1,0 +1,758 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 150px;
+  padding-right: 150px;
+  align-items: center;
+}
+
+.logo {
+  padding-top: 22px;
+  padding-bottom: 22px;
+  display: flex;
+  gap: 4px;
+}
+
+.logo svg {
+  color: rgba(21, 118, 214, 1);
+  width: 24px;
+  height: 24px;
+}
+
+.logo p {
+  font-family: "Barlow", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+a {
+  font-family: "Barlow", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 48px;
+  text-decoration: none;
+  color: rgba(37, 41, 44, 1);
+}
+
+a:hover {
+  color: rgba(21, 118, 214, 1);
+}
+
+.btn {
+  gap: 8px;
+}
+
+.btn-1 {
+  border-radius: 6px;
+  border-color: rgba(21, 118, 214, 1);
+  background-color: rgba(255, 255, 252, 1);
+  color: rgba(21, 118, 214, 1);
+  padding: 10px 18px;
+  transition: ease-out 0.5s;
+}
+
+.btn-2 {
+  background-color: rgba(21, 118, 214, 1);
+  color: rgba(255, 255, 252, 1);
+  border-color: rgba(21, 118, 214, 1);
+  padding: 10px 18px;
+  border-radius: 6px;
+  transition: ease-out 0.5s;
+}
+.btn-1:hover {
+  color: white;
+  box-shadow: inset 0 -100px 0 0 rgba(21, 118, 214, 1);
+}
+
+.btn-2:hover {
+  color: rgba(21, 118, 214, 1);
+  box-shadow: inset 0 -100px 0 0 white;
+}
+
+.btn-1:active {
+  transform: scale(0.9);
+}
+
+.btn-2:active {
+  transform: scale(0.9);
+}
+
+body {
+  width: 100%;
+  height: 200vh;
+}
+
+.background img {
+  max-width:1240px;
+width:100%;
+  height: 500px;
+  border-radius: 10px;
+}
+
+.background {
+  position: relative;
+  padding-left: 150px;
+  padding-top: 12px;
+}
+
+.background::before {
+  content: " ";
+  position: absolute;
+  z-index: 1;
+  inset: 0px;
+  background: rgba(0, 0, 0, 0.5);
+  max-width:1240px;
+width:100%;
+  height: 500px;
+  border-radius: 10px;
+  left: 150px;
+  top: 12px;
+}
+
+.background h2 {
+  position: absolute;
+  top: 200px;
+  left: 600px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: rgba(255, 255, 252, 1);
+  z-index: 2;
+}
+
+.background p {
+  position: absolute;
+  top: 240px;
+  left: 500px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  color: rgba(255, 255, 252, 1);
+  width: 650px;
+  height: 56px;
+  text-align: center;
+  z-index: 2;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 1030px;
+  height: 64px;
+  position: absolute;
+  top: 560px;
+  left: 250px;
+  background-color: white;
+  border-radius: 8px;
+  gap: 10px;
+  padding: 11px 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  z-index: 2;
+}
+
+.box {
+  flex: 1;
+  background: #f5f5f5;
+  padding: 15px;
+  color: gray;
+  font-size: 14px;
+  z-index: 5;
+}
+
+.search-btn {
+  width: 148px;
+  height: 44px;
+  border-radius: 8px;
+  border: solid rgba(21, 118, 214, 1);
+  background: rgba(21, 118, 214, 1);
+  color: white;
+  font-size: 16px;
+  transition: ease-out 0.5s;
+}
+
+.search-btn:hover {
+  color: rgba(21, 118, 214, 1);
+  box-shadow: inset 0 -100px 0 0 white;
+}
+
+.search-btn:active {
+  transform: scale(0.9);
+}
+.warning {
+ max-width:1240px;
+width:100%;
+  height: 72px;
+  background-color: rgba(244, 193, 35, 1);
+  padding-top: 25px;
+  border-radius: 8px;
+  margin-top: 50px;
+  margin-left: 150px;
+  font-size: 16px;
+  padding-left: 24px;
+  align-items: center;
+  justify-content: center;
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+}
+
+.learn {
+  color: rgba(21, 118, 214, 1);
+  font-size: 16px;
+}
+
+.choose-us {
+  margin-top: 50px;
+  margin-left: 150px;
+ max-width:1240px;
+width:100%;
+}
+
+.choose-us h2 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  width: calc((1240px - 60px) / 4);
+  padding-top: 80px;
+}
+
+.card img {
+  position: relative;
+  left: 55px;
+}
+
+.card p {
+  font-weight: 500;
+  font-size: 18px;
+  font-family: "Barlow", sans-serif;
+  padding-top: 27px;
+}
+
+.card span {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  padding-top: 40px;
+  color: rgba(37, 41, 44, 1);
+  position: relative;
+  top: 14px;
+}
+
+.vacation {
+  margin-top: 60px;
+  margin-left: 150px;
+}
+
+.vacation h2 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.vacation span {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  position: relative;
+  top: 16px;
+  width: 610px;
+  height: 44px;
+}
+
+.countries {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.country {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  cursor: pointer;
+}
+.country:hover {
+  transform: rotateY(10deg) rotateX(10deg) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.country:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.1));
+  transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  z-index: 1;
+}
+
+.country:hover:before {
+  transform: translateX(-100%);
+}
+
+.country:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.1));
+  transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  z-index: 1;
+}
+
+.country:hover:after {
+  transform: translateX(100%);
+}
+
+.country img {
+  width: 295px;
+  height: 220px;
+  border-radius: 8px;
+}
+
+.country p {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  margin-top: 14px;
+}
+
+.country span {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: rgba(24, 24, 24, 1);
+}
+
+.trips {
+  margin-top: 60px;
+  margin-left: 150px;
+}
+
+.trips h2 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.trip {
+  position: relative;
+  transition: all 0.5s;
+}
+
+.trip:hover {
+  transform: scale(1.05);
+}
+
+.trip:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+.trip img {
+  width: 400px;
+  height: 280px;
+  position: relative;
+  border-radius: 8px;
+}
+
+.trip p {
+  position: absolute;
+  top: 158px;
+  left: 20px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: rgba(255, 255, 252, 1);
+  z-index: 2;
+}
+
+.trip span {
+  position: absolute;
+  top: 220px;
+  left: 20px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(255, 255, 252, 1);
+  z-index: 2;
+}
+
+.trip::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  z-index: 1;
+}
+
+.popular-hotels {
+  margin-top: 60px;
+  margin-left: 150px;
+}
+
+.popular-hotels h2 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.hotels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+  position: relative;
+  transition: all 0.5s;
+}
+
+.hotel:hover {
+  transform: scale(1.05);
+}
+
+.hotel:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+
+.hotel img {
+  width: 295px;
+  height: 300px;
+  border-radius: 8px;
+}
+
+.hotel p {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  margin-top: 14px;
+}
+
+.hotel span {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: rgba(24, 24, 24, 1);
+}
+
+.popular-things {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 60px;
+  margin-left: 150px;
+}
+
+.popular-things h2 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.popular-things a {
+  text-decoration: none;
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  margin-right: 150px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 300px 410px 190px 250px;
+  grid-template-rows: 240px 240px;
+  gap: 30px;
+  margin-left: 150px;
+}
+
+.grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+}
+
+.cruise {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  position: relative;
+  transition: all 0.5s;
+}
+
+.cruise:hover {
+  transform: scale(1.05);
+}
+
+.cruise:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+
+.museum {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+  position: relative;
+  transition: all 0.5s;
+}
+
+.museum:hover {
+  transform: scale(1.05);
+}
+
+.museum:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+
+.beach {
+  grid-column: 2 / 3;
+  grid-row: 1 / 3;
+  position: relative;
+  transition: all 0.5s;
+}
+
+.beach:hover {
+  transform: scale(1.05);
+}
+
+.beach:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+
+.city {
+  grid-column: 3 / 5;
+  grid-row: 1 / 2;
+  position: relative;
+  transition: all 0.5s;
+}
+
+.city:hover {
+  transform: scale(1.05);
+}
+
+.city:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+
+.food {
+  grid-column: 3 / 4;
+  grid-row: 2 / 3;
+  position: relative;
+  transition: all 0.5s;
+}
+
+.food:hover {
+  transform: scale(1.05);
+}
+
+.food:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+
+.hiking {
+  grid-column: 4 / 5;
+  grid-row: 2 / 3;
+  position: relative;
+  transition: all 0.5s;
+}
+
+.hiking:hover {
+  transform: scale(1.05);
+}
+
+.hiking:active {
+  transform: scale(0.95) rotateZ(1.7deg);
+}
+
+.footprints {
+  margin-top: 50px;
+  margin-left: 150px;
+  max-width:1240px;
+width:100%;
+}
+
+.footprints h2 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.prints {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.print {
+  width: calc((1240px - 60px) / 4);
+  padding-top: 80px;
+}
+
+.print img {
+  position: relative;
+  left: 55px;
+}
+
+.print p {
+  font-weight: 700;
+  font-size: 38.13px;
+  font-family: "Barlow", sans-serif;
+  padding-top: 27px;
+  margin-left: 50px;
+}
+
+.print span {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  padding-top: 40px;
+  color: rgba(37, 41, 44, 1);
+  position: relative;
+  top: 14px;
+  margin-left: 40px;
+}
+
+.app {
+  margin-top: 120px;
+  margin-left: 150px;
+}
+
+.app img {
+  max-width:1240px;
+width:100%;
+}
+
+.footer {
+  width: 100%;
+  height: 510px;
+  background: #f8f6ef;
+  color: #333;
+  margin-top: 122px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.footer-top {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.footer-top h2 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+.footer-top p {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  color: rgba(21, 118, 214, 1);
+  padding-top: 16px;
+  font-size: 16px;
+}
+
+.footer-content {
+  width: 1200px;
+  margin-top: 80px;
+  margin-left: 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.logo-column {
+  width: 225px;
+  height: 70px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.logo-column p {
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  color: rgba(108, 117, 125, 1);
+  font-size: 14px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-column h4 {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+
+.footer-column a {
+  text-decoration: none;
+  color: rgba(108, 117, 125, 1);
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  padding: 0px;
+  font-size: 14px;
+}
+
+.see-more {
+  color: rgba(21, 118, 214, 1);
+  font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.footer-bottom {
+  font-weight: 400;
+  font-family: "Barlow", sans-serif;
+  color: rgba(108, 117, 125, 1);
+  font-size: 14px;
+  margin-top: 60px;
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+a:hover {
+  color: rgba(21, 118, 214, 1);
+}
+
